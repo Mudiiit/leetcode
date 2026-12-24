@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Mudiiit/leetcode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Mudiiit/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Mudiiit/leetcode/tree/master/0326-power-of-three) |
 | [0486-predict-the-winner](https://github.com/Mudiiit/leetcode/tree/master/0486-predict-the-winner) |
 | [0667-beautiful-arrangement-ii](https://github.com/Mudiiit/leetcode/tree/master/0667-beautiful-arrangement-ii) |
@@ -488,4 +489,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Mudiiit/leetcode/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Mudiiit/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
